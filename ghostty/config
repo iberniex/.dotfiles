@@ -49,8 +49,9 @@
 # 
 # Changing this configuration at runtime will only affect new terminals, i.e.
 # new windows, tabs, etc.
-font-family = "Monaspace Neon Frozen" 
-font-family = "AnonymicePro Nerd Font"
+#
+font-family = "Ubuntu Mono" 
+
 font-family-bold = ""
 font-family-italic = ""
 font-family-bold-italic = ""
@@ -143,7 +144,7 @@ font-feature =
 # On Linux with GTK, font size is scaled according to both display-wide and
 # text-specific scaling factors, which are often managed by your desktop
 # environment (e.g. the GNOME display scale and large text settings).
-font-size = 14
+font-size = 18
 
 # A repeatable configuration to set one or more font variations values for
 # a variable font. A variable font is a single font, usually with a filename
@@ -398,15 +399,15 @@ freetype-load-flags = hinting,force-autohint,monochrome,autohint
 # 
 #   - macOS: titlebar tabs style is not updated when switching themes.
 # 
-theme = Gruvbox Dark
+theme = Banana Blueberry
 
 # Background color for the window.
 # Specified as either hex (`#RRGGBB` or `RRGGBB`) or a named X11 color.
-background = #121212
+background =
 
 # Foreground color for the window.
 # Specified as either hex (`#RRGGBB` or `RRGGBB`) or a named X11 color.
-foreground = #7c6f64
+foreground = 
 
 # The foreground and background color for selection. If this is not set, then
 # the selection color is just the inverted window background and foreground
