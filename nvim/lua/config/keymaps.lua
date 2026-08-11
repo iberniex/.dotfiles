@@ -24,5 +24,3 @@ vim.keymap.set("n", "<leader>qq", ":q<CR>", { noremap = true, silent = true, des
 vim.keymap.set("n", "<leader>c", function()
   require("mini.bufremove").delete(0, false)
 end)
-
-vim.keymap.set("n", "<leader>e", ":Lexplore<CR>", { desc = "Toggle netrw explorer" })
