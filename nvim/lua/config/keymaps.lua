@@ -1,14 +1,5 @@
 -- Escape configuration to change from '<ESC>' to "<jj>"
-if vim.g.vscode then
-  vim.keymap.set("i", "jj", "<Esc>", { noremap = true, silent = true })
-end
-
-vim.keymap.set("i", "jj", "<Esc>", { noremap = true, silent = true })
-
 vim.keymap.set("n", "<leader>ww", ":w<CR>", { noremap = true, silent = true })
-
--- save and quit configuration
-vim.keymap.set("n", "<leader>wq", ":wq<CR>", { noremap = true, silent = true, desc = "save and quit" })
 
 -- save all buffers configuration
 vim.keymap.set(
