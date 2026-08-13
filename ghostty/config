@@ -103,7 +103,7 @@ font-style-bold-italic = default
 # explicitly disable it. You cannot partially disable `bold-italic`.
 # 
 # By default, synthetic styles are enabled.
-font-synthetic-style = false
+font-synthetic-style = bold
 
 # Apply a font feature. To enable multiple font features you can repeat
 # this multiple times or use a comma-separated list of feature settings.
@@ -399,7 +399,7 @@ freetype-load-flags = hinting,force-autohint,monochrome,autohint
 # 
 #   - macOS: titlebar tabs style is not updated when switching themes.
 # 
-theme = Blue Berry Pie
+theme = Blazer
 
 # Background color for the window.
 # Specified as either hex (`#RRGGBB` or `RRGGBB`) or a named X11 color.
@@ -422,7 +422,7 @@ selection-background =
 # 
 # If you select across cells with differing foregrounds and backgrounds, the
 # selection color will vary across the selection.
-selection-invert-fg-bg = false
+selection-invert-fg-bg = true
 
 # The minimum contrast ratio between the foreground and background colors.
 # The contrast ratio is a value between 1 and 21. A value of 1 allows for no
