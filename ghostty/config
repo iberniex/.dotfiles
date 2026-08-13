@@ -50,7 +50,7 @@
 # Changing this configuration at runtime will only affect new terminals, i.e.
 # new windows, tabs, etc.
 #
-font-family = "Ubuntu Mono" 
+font-family = "DejaVu Sans Mono" 
 
 font-family-bold = ""
 font-family-italic = ""
@@ -103,7 +103,7 @@ font-style-bold-italic = default
 # explicitly disable it. You cannot partially disable `bold-italic`.
 # 
 # By default, synthetic styles are enabled.
-font-synthetic-style = bold,italic,bold-italic
+font-synthetic-style = false
 
 # Apply a font feature. To enable multiple font features you can repeat
 # this multiple times or use a comma-separated list of feature settings.
@@ -144,7 +144,7 @@ font-feature =
 # On Linux with GTK, font size is scaled according to both display-wide and
 # text-specific scaling factors, which are often managed by your desktop
 # environment (e.g. the GNOME display scale and large text settings).
-font-size = 20
+font-size = 17
 
 # A repeatable configuration to set one or more font variations values for
 # a variable font. A variable font is a single font, usually with a filename
@@ -189,7 +189,7 @@ font-codepoint-map =
 
 # Draw fonts with a thicker stroke, if supported.
 # This is currently only supported on macOS.
-font-thicken = true
+font-thicken = false
 
 # Strength of thickening when `font-thicken` is enabled.
 # 
