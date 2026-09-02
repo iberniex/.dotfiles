@@ -14,7 +14,7 @@ tags:
 aliases:
 ---
 
-# {{Title}}
+## {{Title}}
 
 by {{author}}
 
@@ -22,53 +22,53 @@ by {{author}}
 
 > [!summary] > {{description}}
 
-## Table of Contents
+### Table of Contents
 
 <!--Link to table of contents (TOC) -->
 
 -
 
-## Notes
+### Notes
 
 <!-- The main content of my thoughts really -->
 
 -
 
-## Quotes
+### Quotes
 
 <!-- Notable quotes with reference to their page or location -->
 
-## Bibliography
+### Bibliography
 
 > `= this.bibliography`
 
-## Work to be done
+### Work to be done
 
-**Tasks**
+- **Tasks**
 
 <!-- What remains to be done with this note? -->
 
-**Questions**
+- **Questions**
 
 <!-- What remains for you to consider? -->
 
 ---
 
-# Back Matter
+## Back Matter
 
-**Source**
+- **Source**
 
 <!-- Always keep a link to the source- -->
 
 - based_on::
 
-**References**
+- **References**
 
 <!-- Links to pages not referenced in the content. -->
 
 - see::
 
-**Terms**
+- **Terms**
 
 <!-- Links to definition pages. -->
 
@@ -78,4 +78,4 @@ by {{author}}
 
 - used_in::
 
-- ***
+---

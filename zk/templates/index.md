@@ -8,11 +8,12 @@ tags:
 created: {{format-date now "medium"}}
 ---
 
-# {{title}} Index
+## {{title}} Index
 
-A central hub for all notes, definitions, and resources related to **{{Title Case Topic}}**.
+A central hub for all notes, definitions, and resources
+related to **{{Title Case Topic}}**.
 
-**Related Journals**
+- **Related Journals**
 
 ```dataview
 table title as "Journal", file.link as "Note", tags
@@ -21,7 +22,7 @@ where contains(tags, "{{title}}") and contains(tags, "journal")
 sort file.name asc
 ```
 
-**Fleeting Notes**
+- **Fleeting Notes**
 
 ```dataview
 table title as "Fleeting", file.link as "Note", tags
@@ -30,7 +31,7 @@ where contains(tags, "{{title}}") and contains(tags, "fleeting")
 sort file.name asc
 ```
 
-**Permanent Notes**
+- **Permanent Notes**
 
 ```dataview
 table title as "Permanent", file.link as "Note", tags
@@ -39,8 +40,7 @@ where contains(tags, "{{title}}") and contains(tags, "permanent")
 sort file.name asc
 ```
 
-
-**Project Notes**
+- **Project Notes**
 
 ```dataview
 table title as "Projects", file.link as "Note", tags
@@ -49,7 +49,7 @@ where contains(tags, "{{title}}") and contains(tags, "projects")
 sort file.name asc
 ```
 
-**Definitions & Terms**
+- **Definitions & Terms**
 
 ```dataview
 table title as "Term", file.link as "Note", tags
@@ -58,8 +58,7 @@ where contains(tags, "{{title}}") and contains(tags, "term")
 sort file.name asc
 ```
 
-**Guides $ concepts**
-
+- **Guides $ concepts**
 
 ```dataview
 table title as "Guide", file.link as "Note", tags
@@ -68,7 +67,7 @@ where contains(tags, "{{title}}") and contains(tags, "guide")
 sort file.name asc
 ```
 
-**Code Snippets & Patterns**
+- **Code Snippets & Patterns**
 
 ```dataview
 table title as "Snippet", file.link as "Note", tags
@@ -77,7 +76,7 @@ where contains(tags, "{{title}}") and contains(tags, "snippet", "pattern")
 sort file.name asc
 ```
 
-**Open Questions**
+- **Open Questions**
 
 ```dataview
 table question as "Prompt", file.link as "Note"
@@ -87,15 +86,15 @@ sort file.name asc
 ```
 
 ---
-# Back Matter
 
-**Related Indexes**
+## Back Matter
 
--
-
-**Resources**
+- **Related Indexes**
 
 -
 
+- **Resources**
+
+-
 
 ---

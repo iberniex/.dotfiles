@@ -16,64 +16,67 @@ tags:
     - level/{{level}}
     - guide
 ---
-# {{Title}}
+## {{Title}}
 <!--  Clear and descriptive title -->
 <!-- A supporting visual from front matter if available -->
 ```dataviewjs
 dv.paragraph(dv.current().visual);
 ```
 
-## Overview
+### Overview
 <!-- What will this guide teach? -->
 > [!Guide]
 > `= this.lead`
 
-## Prerequisites
+### Prerequisites
 <!-- What knowledge/tools are needed before starting? -->
 -
 
-## Learning Objectives
+### Learning Objectives
 <!-- What will you know/be able to do after completing this guide? -->
 -
 
-## Steps
-### Step 1: 
+### Steps
+
+#### Step 1
 <!-- Detailed instructions for each step -->
 
-### Step 2:
+#### Step 2
 
-### Step 3:
+#### Step 3
 
-## Troubleshooting
+### Troubleshooting
 <!-- Common issues and solutions -->
 -
 
-## Next Steps
+### Next Steps
 <!-- What to do after completing this guide -->
 -
 
-**Tasks**
+- **Tasks**
 <!-- What remains to be done with this note? -->
 -
 
-**Questions**
+- **Questions**
 <!-- What remains for you to consider? -->
 - question::
 
 ---
-# Back Matter
-**Source**
+
+## Back Matter
+
+- **Source**
 <!-- Always keep a link to the source- -->
 - based_on::
 
-**References**
+- **References**
 <!-- Links to pages not referenced in the content.-->
 - see::
 
-**Related Guides**
+- **Related Guides**
 <!-- Links to follow-up or prerequisite guides -->
 -
 
-**Target**
+- **Target**
 <!-- Link to project note or externaly published content. -->
 - used_in::

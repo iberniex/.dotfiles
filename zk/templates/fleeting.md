@@ -9,31 +9,31 @@ tags:
     - fleeting
 ---
 
-# {{Title}}
+## {{Title}}
 
 <!--  Clear and descriptive title -->
 
 > [!Summary] > `= this.lead`
 
-**Details**
+- **Details**
 
 <!-- Main content in body of my note  -->
 
 -
 
-**Supporting Content**
+- **Supporting Content**
 
 <!-- Supporting content in tail of my note  -->
 
 -
 
-**Tasks**
+- **Tasks**
 
 <!-- What remains to be done with this note? -->
 
 -
 
-**Questions**
+- **Questions**
 
 <!-- What remains for you to consider? -->
 
@@ -41,27 +41,27 @@ tags:
 
 ---
 
-# Back Matter
+## Back Matter
 
-**Source**
+- **Source**
 
 <!-- Always keep a link to the source- -->
 
 - based_on::
 
-**References**
+- **References**
 
 <!-- Links to pages not referenced in the content. -->
 
 - see::
 
-**Terms**
+- **Terms**
 
 <!-- Links to definition pages. -->
 
 -
 
-**Target**
+- **Target**
 
 <!-- Link to project note or externaly published content. -->
 

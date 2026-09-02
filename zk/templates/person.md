@@ -14,55 +14,52 @@ tags:
 bio_short:
 ---
 
-# {{Title}}
+## {{Title}}
 
-##  Bio
+### Bio
 <!-- Short biography of the AUTHOR -->
 
 > [!Bio short]
 > `= this.bio_short`
 
-
-
-## Books
+### Books
 <!-- Only most important I‘ve read -->
-- 
+-
 
-## Notes
+### Notes
 <!-- The main content of my thoughts really -->
-- 
+-
 
-
-## Quotes
+### Quotes
 <!-- Notable quotes with reference to their page or location -->
-- 
+-
 
-**Tasks**
-<!-- What remains to be done with this note? --> 
-- 
+- **Tasks**
+<!-- What remains to be done with this note? -->
+-
 
-**Questions**
-<!-- What remains for you to consider? --> 
-- 
+- **Questions**
+<!-- What remains for you to consider? -->
+-
 
 ---
-# Back Matter
 
-**Source**
-<!-- Always keep a link to the source- --> 
+## Back Matter
+
+- **Source**
+<!-- Always keep a link to the source- -->
 - based_on::
 
-**References**
+- **References**
 <!-- Links to pages not referenced in the content. -->
-- see:: 
+- see::
 
-**Terms**
+- **Terms**
 <!-- Links to definition pages. -->
-- 
+-
 
-**Target**
+- **Target**
 <!-- Link to project note or externaly published content. -->
 - used_in::
-
 
 ---

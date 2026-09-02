@@ -12,7 +12,7 @@ created:
 modified:
 ---
 
-# {{format-date now "long"}}
+## {{format-date now "long"}}
 
 ## Daily Journal
 
@@ -22,9 +22,9 @@ modified:
 
 ### **Tasks to be done**
 
-**Tasks**
+- **Tasks**
 
-**Questions**
+- **Questions**
 
 ---
 
@@ -36,4 +36,4 @@ modified:
 
 ### **Terms**
 
-- ***
+---

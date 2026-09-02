@@ -15,56 +15,58 @@ tags:
     - complexity/{{complexity}}
     - concept
 ---
-# {{Title}}
+## {{Title}}
 <!--  Clear and descriptive title -->
 <!-- A supporting visual from front matter if available -->
 ```dataviewjs
 dv.paragraph(dv.current().visual);
 ```
 
-## Overview
+### Overview
 <!-- Brief introduction to the concept -->
 > [!Abstract]
 > `= this.lead`
 
-## Core Principles
+### Core Principles
 <!-- Main ideas or principles that define this concept -->
 -
 
-## Applications
+### Applications
 <!-- How this concept is used in practice -->
 -
 
-## Related Concepts
+### Related Concepts
 <!-- Connections to other concepts -->
 -
 
-## Examples
+### Examples
 <!-- Concrete examples that illustrate the concept -->
 -
 
-**Tasks**
+- **Tasks**
 <!-- What remains to be done with this note? -->
 -
 
-**Questions**
+- **Questions**
 <!-- What remains for you to consider? -->
 - question::
 
 ---
-# Back Matter
-**Source**
+
+## Back Matter
+
+- **Source**
 <!-- Always keep a link to the source- -->
 - based_on::
 
-**References**
+- **References**
 <!-- Links to pages not referenced in the content.-->
 - see::
 
-**Terms**
+- **Terms**
 <!-- Links to definition pages. -->
 -
 
-**Target**
+- **Target**
 <!-- Link to project note or externaly published content. -->
 - used_in::

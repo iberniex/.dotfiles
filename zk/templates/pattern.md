@@ -16,68 +16,72 @@ tags:
     - complexity/{{complexity}}
     - pattern
 ---
-# {{Title}}
+## {{Title}}
 <!--  Clear and descriptive title -->
 <!-- A supporting visual from front matter if available -->
 ```dataviewjs
 dv.paragraph(dv.current().visual);
 ```
 
-## Intent
+### Intent
 <!-- What problem does this pattern solve? -->
 > [!Intent]
 > `= this.intent`
 
-## Problem
+### Problem
 <!-- Detailed description of the problem -->
 
-## Solution
+### Solution
 <!-- How the pattern solves the problem -->
 
-## Structure
+### Structure
 <!-- Components and their relationships -->
 
-## Implementation
+### Implementation
 <!-- How to implement this pattern -->
 
-## Consequences
+### Consequences
 <!-- Benefits and drawbacks -->
-### Benefits
+#### Benefits
+
 -
 
-### Drawbacks
+#### Drawbacks
+
 -
 
-## When to Use
+### When to Use
 <!-- Situations where this pattern is appropriate -->
 -
 
-## Related Patterns
+### Related Patterns
 <!-- Links to similar or complementary patterns -->
 -
 
-**Tasks**
+- **Tasks**
 <!-- What remains to be done with this note? -->
 -
 
-**Questions**
+- **Questions**
 <!-- What remains for you to consider? -->
 - question::
 
 ---
-# Back Matter
-**Source**
+
+## Back Matter
+
+- **Source**
 <!-- Always keep a link to the source- -->
 - based_on::
 
-**References**
+- **References**
 <!-- Links to pages not referenced in the content.-->
 - see::
 
-**Examples**
+- **Examples**
 <!-- Links to concrete implementations -->
 -
 
-**Target**
+- **Target**
 <!-- Link to project note or externaly published content. -->
 - used_in::

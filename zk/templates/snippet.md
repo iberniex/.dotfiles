@@ -16,50 +16,53 @@ tags:
     - category/{{category}}
     - snippet
 ---
-# {{Title}}
+## {{Title}}
 <!--  Clear and descriptive title -->
 <!-- A supporting visual from front matter if available -->
 ```dataviewjs
 dv.paragraph(dv.current().visual);
 ```
 
-## Purpose
+### Purpose
 <!-- What does this snippet accomplish? -->
 
-## Code
+### Code
+
 ```{{language}}
 <!-- Your code snippet here -->
 ```
 
-## Usage
+### Usage
 <!-- How to implement or use this snippet -->
 
-## Parameters
+### Parameters
 <!-- If applicable, describe parameters/arguments -->
-- 
+-
 
-**Tasks**
+- **Tasks**
 <!-- What remains to be done with this note? -->
 -
 
-**Questions**
+- **Questions**
 <!-- What remains for you to consider? -->
 - question::
 
 ---
-# Back Matter
-**Source**
+
+## Back Matter
+
+- **Source**
 <!-- Always keep a link to the source- -->
 - based_on::
 
-**References**
+- **References**
 <!-- Links to pages not referenced in the content.-->
 - see::
 
-**Related Snippets**
+- **Related Snippets**
 <!-- Links to similar or related code snippets -->
 -
 
-**Target**
+- **Target**
 <!-- Link to project note or externaly published content. -->
 - used_in::

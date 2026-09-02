@@ -11,7 +11,7 @@ tags:
 lead:
 question:
 ---
-# {{Title}}
+## {{Title}}
 
 <!-- Detailed question from "lead"-key  in properties section -->
 
@@ -22,33 +22,32 @@ question:
 > [!Answer]
 > `= this.lead`
 
+- **Tasks**
+<!-- What remains to be done with this note? -->
+-
 
-**Tasks**
-<!-- What remains to be done with this note? --> 
-- 
-
-**Questions**
-<!-- What remains for you to consider? --> 
-- 
+- **Questions**
+<!-- What remains for you to consider? -->
+-
 
 ---
-# Back Matter
 
-**Source**
-<!-- Always keep a link to the source- --> 
+## Back Matter
+
+- **Source**
+<!-- Always keep a link to the source- -->
 - based_on::
 
-**References**
+- **References**
 <!-- Links to pages not referenced in the content.-->
-- see:: 
+- see::
 
-**Terms**
+- **Terms**
 <!-- Links to definition pages. -->
-- 
+-
 
-**Target**
+- **Target**
 <!-- Link to project note or externaly published content. -->
 - used_in::
-
 
 ---

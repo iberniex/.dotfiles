@@ -12,21 +12,22 @@ tags:
   - literature
 ---
 
-# {{title}}
+## {{title}}
 
-<!-- Quote and author from frontmatter goes here. Also used for Dataview list of quotes. -->
+<!-- Quote and author from frontmatter goes here. 
+Also used for Dataview list of quotes. -->
 
 > [!QUOTE]
 > `= this.quote`
 > — `= this.author`
 
-**Tasks**
+- **Tasks**
 
 <!-- What remains to be done with this note? -->
 
 -
 
-**Questions**
+- **Questions**
 
 <!-- What remains for you to consider? -->
 
@@ -34,27 +35,27 @@ tags:
 
 ---
 
-# Back Matter
+## Back Matter
 
-**Source**
+- **Source**
 
 <!-- Always keep a link to the source- -->
 
 - based_on::
 
-**References**
+- **References**
 
 <!-- Links to pages not referenced in the content. -->
 
 - see::
 
-**Terms**
+- **Terms**
 
 <!-- Links to definition pages. -->
 
 -
 
-**Target**
+- **Target**
 
 <!-- Link to project note or externaly published content. -->
 
