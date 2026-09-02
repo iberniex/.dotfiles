@@ -11,8 +11,17 @@ return {
     "BufReadPre " .. vim.fn.expand("~") .. "Documents/vault/*.md",
     "BufNewFile  " .. vim.fn.expand("~") .. "Documents/vault/*.md",
   },
+  dependencies = {
+    -- Required.
+    "nvim-lua/plenary.nvim",
+    "nvim-telescope/telescope.nvim",
+    "nvim-treesitter/nvim-treesitter",
+  },
 
   opts = {
+    picker = {
+      name = "snacks.picker",
+    },
     legacy_commands = false,
     ui = { enable = false },
     workspaces = {
@@ -41,6 +50,38 @@ return {
         path = "~/Documents/vault/002-Journal",
       },
     },
+
+    callbacks = {
+      enter_note = function(note)
+        vim.keymap.set("n", "<leader>ch", "<cmd>Obsidian toggle_checkbox<cr>", {
+          buffer = true,
+          desc = "Toggle checkbox",
+        })
+      end,
+    },
+    -- mappings = {
+    --   -- Overrides the 'gf' mapping to work on markdown/wiki links within your vault.
+    --   ["gf"] = {
+    --     action = function()
+    --       return require("obsidian").util.gf_passthrough()
+    --     end,
+    --     opts = { noremap = false, expr = true, buffer = true },
+    --   },
+    --   -- Toggle check-boxes.
+    --   ["<leader>ch"] = {
+    --     action = function()
+    --       return require("obsidian").util.toggle_checkbox()
+    --     end,
+    --     opts = { buffer = true },
+    --   },
+    --   -- Smart acion depending on context, either follow link or toggle checkbox.
+    --   ["cf"] = {
+    --     action = function()
+    --       return require("obsidian").util.smart_action()
+    --     end,
+    --     opts = { buffer = true, expr = true },
+    --   },
+    -- },
     -- default folder for notes
     notes_subdir = "000-Index",
 
