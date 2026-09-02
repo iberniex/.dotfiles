@@ -11,14 +11,9 @@ return {
     "BufReadPre " .. vim.fn.expand("~") .. "Documents/vault/*.md",
     "BufNewFile  " .. vim.fn.expand("~") .. "Documents/vault/*.md",
   },
-  dependencies = {
-    -- Required.
-    "nvim-lua/plenary.nvim",
-    "nvim-telescope/telescope.nvim",
-    "nvim-treesitter/nvim-treesitter",
-  },
 
   opts = {
+    legacy_commands = false,
     ui = { enable = false },
     workspaces = {
       {
@@ -62,39 +57,9 @@ return {
       template = nil,
     },
 
-    -- auto completion with cmp
-    completion = {
-      nvim_cmp = false,
-      min_chars = 2,
-    },
-
     -- setting the log level for obsidian.nvim
     log_level = vim.log.levels.INFO,
 
-    -- default mappings
-    mappings = {
-      -- Overrides the 'gf' mapping to work on markdown/wiki links within your vault.
-      ["gf"] = {
-        action = function()
-          return require("obsidian").util.gf_passthrough()
-        end,
-        opts = { noremap = false, expr = true, buffer = true },
-      },
-      -- Toggle check-boxes.
-      ["<leader>ch"] = {
-        action = function()
-          return require("obsidian").util.toggle_checkbox()
-        end,
-        opts = { buffer = true },
-      },
-      -- Smart acion depending on context, either follow link or toggle checkbox.
-      ["cf"] = {
-        action = function()
-          return require("obsidian").util.smart_action()
-        end,
-        opts = { buffer = true, expr = true },
-      },
-    },
     new_notes_location = "current_dir",
 
     -- Optional, customize how note IDs are generated given an optional title.
@@ -123,30 +88,6 @@ return {
       end
       return randm .. "-" .. tostring(os.date("%Y%m%d")) .. "-" .. suffix
     end,
-
-    -- Optional, alternatively you can customize the frontmatter data.
-    ---@return table
-    note_frontmatter_func = function(note)
-      -- Add the title of the note as an alias.
-      if note.title then
-        note:add_alias(note.title)
-      end
-
-      local out = { id = note.id, aliases = note.aliases, tags = note.tags }
-
-      -- `note.metadata` contains any manually added fields in the frontmatter.
-      -- So here we just make sure those fields are kept in the frontmatter.
-      if note.metadata ~= nil and not vim.tbl_isempty(note.metadata) then
-        for k, v in pairs(note.metadata) do
-          out[k] = v
-        end
-      end
-
-      return out
-    end,
-
-    -- customize how wiki links are formatted
-    wiki_link_func = "use_alias_only",
 
     -- Optional, for templates (see below).
     templates = {
